@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word: Primeros Pasos - Colegio Integral San Paulo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Quicksand', sans-serif; }
+        .sidebar-item:hover { background-color: #3b82f6; color: white; }
+        .active-lesson { background-color: #2b579a; color: white; }
+        .card-shadow { box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1); }
+    </style>
+</head>
+<body class="bg-blue-50 text-gray-800 flex flex-col min-h-screen">
+
+    <header class="bg-[#2b579a] text-white p-6 shadow-lg flex justify-between items-center">
+        <div>
+            <h1 class="text-3xl font-bold italic text-yellow-400">🚀 Word: Primeros Pasos</h1>
+            <p class="text-sm opacity-90 font-bold">Colegio Integral San Paulo | Docente: Pedro Fuentes</p>
+        </div>
+        <div class="hidden md:block text-right">
+            <span class="bg-white text-[#2b579a] px-4 py-2 rounded-full font-extrabold shadow-md">
+                ¡Hola, Explorador Digital! 🌟
+            </span>
+        </div>
+    </header>
+
+    <div class="flex flex-col md:flex-row flex-grow">
+        <aside class="w-full md:w-64 bg-white shadow-md p-4 border-r border-blue-100">
+            <h2 class="font-bold text-xl mb-6 border-b-2 border-blue-500 pb-2 text-blue-800">Módulos del Curso</h2>
+            <nav class="space-y-3">
+                <button class="w-full text-left p-3 rounded-xl active-lesson font-bold flex items-center gap-2 shadow-sm">
+                    <span>🎨</span> 1. El Grupo Fuente
+                </button>
+                <button class="w-full text-left p-3 rounded-xl sidebar-item flex items-center gap-2 opacity-50 cursor-not-allowed text-gray-400">
+                    <span>✨</span> 2. WordArt (Próximamente)
+                </button>
+                <button class="w-full text-left p-3 rounded-xl sidebar-item flex items-center gap-2 opacity-50 cursor-not-allowed text-gray-400">
+                    <span>📝</span> 3. Grupo Párrafo
+                </button>
+                <button class="w-full text-left p-3 rounded-xl sidebar-item flex items-center gap-2 opacity-50 cursor-not-allowed text-gray-400">
+                    <span>👔</span> 4. Estilos de Texto
+                </button>
+            </nav>
+        </aside>
+
+        <main class="flex-1 p-4 md:p-8">
+            <div class="max-w-4xl mx-auto space-y-12">
+                
+                <section class="bg-white p-6 rounded-2xl card-shadow border-l-8 border-yellow-400">
+                    <h2 class="text-2xl font-bold text-blue-800 mb-3">¡Bienvenidos al Viaje Digital! 🚀</h2>
+                    <p class="text-lg leading-relaxed text-gray-700">
+                        ¡Hola, explorador del saber! Bienvenidos a nuestro curso <strong>Word: Primeros Pasos</strong>. En este viaje digital, aprenderemos que escribir no es solo poner letras en una pantalla, ¡es darles vida! Aquí descubrirás cómo transformar un texto sencillo en una obra de arte usando las herramientas mágicas que el <strong>Docente Pedro Fuentes</strong> ha preparado para ti. ¡Prepárate para dominar el teclado y sorprender a todos con tus creaciones!
+                    </p>
+                </section>
+
+                <div class="bg-white p-5 rounded-2xl card-shadow border-t-4 border-red-500">
+                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2 text-red-600">
+                        🎬 Paso 1: Mira el Video Tutorial
+                    </h3>
+                    <div class="aspect-video rounded-xl overflow-hidden shadow-inner border border-gray-200 bg-black">
+                        <iframe src="https://drive.google.com/file/d/1l2hAD4cQoxJmexlhyrOosRrTrFQ--oXJ/preview" 
+                                width="100%" height="100%" allow="autoplay"></iframe>
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl card-shadow border-t-4 border-green-500">
+                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2 text-green-700">
+                        📖 Paso 2: Guía de Superhéroe (Presentación)
+                    </h3>
+                    <div class="w-full h-[500px] rounded-xl overflow-hidden shadow-inner border border-gray-200">
+                        <iframe src="https://drive.google.com/file/d/1ck_yCkydbxKS4IPDvPrQBRMDhYvAx4Vf/preview" 
+                                width="100%" height="100%"></iframe>
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl card-shadow border-t-4 border-blue-400">
+                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2 text-blue-600">
+                        🔍 Paso 3: Mapa del Grupo Fuente
+                    </h3>
+                    <p class="mb-4 text-gray-600 italic">Usa esta imagen para encontrar rápidamente los botones en tu computador:</p>
+                    <div class="rounded-xl overflow-hidden border border-blue-100 bg-gray-50 flex justify-center p-4">
+                        <img src="https://i.ibb.co/1tprpwPT/04Fuente.png" alt="Grupo Fuente de Word" class="max-w-full h-auto rounded-lg shadow-sm">
+                    </div>
+                </div>
+
+                <section class="bg-white p-8 rounded-2xl card-shadow border-2 border-dashed border-blue-400">
+                    <h2 class="text-3xl font-bold text-blue-900 mb-6 flex items-center gap-3">
+                        🎯 Misión Final: ¡A Practicar!
+                    </h2>
+                    
+                    <div class="space-y-4 text-lg">
+                        <p class="font-bold text-blue-700 underline italic">Instrucciones de la Actividad Práctica 01:</p>
+                        <ul class="list-disc list-inside space-y-3 text-gray-700 ml-4">
+                            <li><strong>1.</strong> Escribe tu nombre completo en el documento.</li>
+                            <li><strong>2.</strong> Elige el tipo de letra (fuente) que más te guste.</li>
+                            <li><strong>3.</strong> Aplica <strong>negrita</strong> a tu nombre.</li>
+                            <li><strong>4.</strong> Cambia el tamaño de la letra a <strong>18</strong>.</li>
+                            <li><strong>5.</strong> Resalta tu nombre con color <strong>amarillo</strong>.</li>
+                            <li><strong>6.</strong> Escribe la fórmula química <strong>H₂O</strong> usando el botón de <strong>subíndice</strong>.</li>
+                            <li><strong>7.</strong> Escribe la potencia matemática <strong>5²</strong> usando el botón de <strong>superíndice</strong>.</li>
+                            <li><strong>8.</strong> <strong>Reto Extra:</strong> Escribe "¡LOGRADO!" usando colores de arcoíris o efectos especiales.</li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-8 p-6 bg-yellow-50 rounded-xl border border-yellow-200">
+                        <p class="text-sm font-bold text-yellow-800 text-center">
+                            📢 IMPORTANTE: Guarda tu archivo como <code class="bg-white px-2 py-1 rounded">Actividad01_TuNombre.docx</code> y súbelo a la plataforma del colegio para que el Profe Pedro lo revise.
+                        </p>
+                    </div>
+
+                    <div class="text-center mt-10">
+                        <button onclick="lanzarMisionCumplida()" 
+                                class="bg-yellow-400 hover:bg-yellow-500 text-blue-900 font-extrabold py-5 px-12 rounded-full text-2xl shadow-xl transform transition hover:scale-105 active:scale-95 border-b-4 border-yellow-600">
+                            🌟 ¡MISIÓN CUMPLIDA! 🌟
+                        </button>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+<footer class="bg-gray-900 text-gray-400 text-center py-8 border-t border-gray-800 mt-auto">
+    <div class="max-w-4xl mx-auto px-4">
+        <p class="text-base font-semibold mb-2 text-white">
+            &copy; 2026 Ing. Pedro Javier Fuentes Parada. Todos los derechos reservados.
+        </p>
+        <p class="text-xs uppercase tracking-widest opacity-60">
+            Tecnología e Informática | Colegio Integral San Paulo
+        </p>
+        <div class="mt-4 text-[10px] opacity-40 leading-relaxed">
+            Queda prohibida la reproducción total o parcial de este contenido educativo, 
+            así como su tratamiento informático o su transmisión en cualquier forma o por cualquier medio, 
+            sin el permiso previo y por escrito del titular del copyright.
+        </div>
+    </div>
+</footer>
+
+    <script>
+        function lanzarMisionCumplida() {
+            confetti({
+                particleCount: 200,
+                spread: 100,
+                origin: { y: 0.7 },
+                colors: ['#2b579a', '#facc15', '#ef4444', '#22c55e']
+            });
+            
+            setTimeout(() => {
+                alert("¡Felicidades Explorador! Has terminado tus actividades. ¡Eres un genio de Word!");
+            }, 500);
+        }
+    </script>
+</body>
+</html>
